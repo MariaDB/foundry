@@ -22,7 +22,7 @@ endif()
 
 ExternalProject_Add(duckdb
   GIT_REPOSITORY https://github.com/drrtuy/duckdb-engine
-  GIT_TAG 67bf88f31e878b13e69587e544b52b6bf51b041c
+  GIT_TAG e1bbee4142992296ff4aebd0731719df3e81d5cf
   INSTALL_COMMAND ""
   CMAKE_ARGS ${CMAKE_ARGS}
 )
